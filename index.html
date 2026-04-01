@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Brains</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">CRYPTO <span>BRAINS</span></div>
+            <ul>
+                <li><a href="#home">Головна</a></li>
+                <li><a href="#about">Про нас</a></li>
+                <li><a href="#services">Сервіси</a></li>
+            </ul>
+           <button id="open-auth" class="btn-main">Приєднатися</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Майбутнє крипто-технологій вже тут</h1>
+            <p>Розвивай свій інтелект разом з Crypto Brains. Аналітика, навчання та інструменти для успіху.</p>
+            <div class="hero-btns">
+                <button class="btn-main">Почати</button>
+                <button class="btn-outline">Дізнатись більше</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <div class="grid">
+            <div class="card">
+                <h3>Аналітика</h3>
+                <p>Глибокий аналіз ринку 24/7.</p>
+            </div>
+            <div class="card">
+                <h3>Спільнота</h3>
+                <p>Спілкуйся з експертами галузі.</p>
+            </div>
+            <div class="card">
+                <h3>Навчання</h3>
+                <p>Курси від новачків до профі.</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <div id="auth-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        
+        <div id="login-form">
+            <h2>Вхід</h2>
+            <input type="email" placeholder="Email" id="login-email">
+            <input type="password" placeholder="Пароль" id="login-pass">
+            <button class="btn-main" onclick="handleAuth('login')">Увійти</button>
+            <p>Немає аккаунту? <a href="#" onclick="toggleAuth()">Реєстрація</a></p>
+        </div>
+
+        <div id="signup-form" style="display: none;">
+            <h2>Реєстрація</h2>
+            <input type="text" placeholder="Ім'я" id="reg-name">
+            <input type="email" placeholder="Email" id="reg-email">
+            <input type="password" placeholder="Пароль" id="reg-pass">
+            <button class="btn-main" onclick="handleAuth('signup')">Створити аккаунт</button>
+            <p>Вже є аккаунт? <a href="#" onclick="toggleAuth()">Увійти</a></p>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
